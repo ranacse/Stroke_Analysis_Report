@@ -1,4 +1,6 @@
 
+<img width="1333" height="753" alt="Stroke Risk   Health Factor Analysis" src="https://github.com/user-attachments/assets/945d4794-ae0b-42f4-8be7-943e27ff971e" />
+
 # Stroke Risk & Health Factor Analysis Dashboard
 ### Tools: Power BI | SQL | Statistical Analysis
 
